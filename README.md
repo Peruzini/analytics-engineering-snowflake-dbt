@@ -6,6 +6,16 @@
 
 ## Case de portfólio — E-commerce Analytics
 
+### Vitrine interativa — 4 dashboards HTML
+
+[![Receita e performance — dashboard HTML](labs/ecommerce-analytics/gallery/executiva.png)](labs/ecommerce-analytics/README.md)
+
+**[Ver os quatro dashboards e as capturas](labs/ecommerce-analytics/README.md)** · [Código da aplicação HTML](labs/ecommerce-analytics/index.html)
+
+A vitrine HTML UX-04A reaproveita os CSVs versionados e o motor analítico do laboratório. São 14 gráficos, filtros contextuais e exportações CSV/PNG. É uma implementação independente do PBIP, não uma nova homologação do Power BI Desktop. Para experimentar localmente, execute \`python -m http.server 8081 --bind 127.0.0.1\` na raiz e abra \`http://127.0.0.1:8081/labs/ecommerce-analytics/\`.
+
+
+
 **Dados sintéticos → engenharia de dados testável → narrativa visual para tomada de decisão.**
 
 | Pedidos | Receita sintética | DAX | Dashboards |
